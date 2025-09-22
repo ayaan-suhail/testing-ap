@@ -1,0 +1,75 @@
+.image{
+  display: flex;
+  margin-top: 50px;
+  justify-content: space-around;
+}
+.color{
+  color: aliceblue;
+  font-size: 16px;
+
+}
+.line{
+  transform: rotate(180deg);
+  width: 200px;
+  margin-left: -1px;
+}
+.text{
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: center;
+  margin-left: 40px;
+}
+.heading{
+  color: azure;
+  font-size: 60px;
+}
+.rotat{
+  transform: rotate(-35deg);
+}
+.item{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.ite{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+.white{
+  color: aliceblue;
+  font-size: 40px;
+}
+.play{
+  height: 45px;
+  border-radius: 100px;
+  border: 1px solid white;
+  background-color: transparent;
+  width: 45px;
+  text-align: center;
+}
+.pla{
+  color: aliceblue;
+  font-size: 20px;
+  position: relative;
+  top: 9px;
+}
+.p{
+  color: aliceblue;
+}
+.dot{
+  height: 60px;
+  width: 60px;
+  border-radius: 100px;
+  background-color: black;
+}
+.img{
+  height: 450px;
+  position: relative;
+  top: 35px;
+}
+.home{
+  color: chartreuse;
+}

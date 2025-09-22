@@ -1,0 +1,48 @@
+*{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.M{
+  background-color: chartreuse;
+  border-radius: 50px;
+  width: 30px;
+  height: 30px;
+  text-align: center;
+  font-size: 25px;
+  font-weight: 200;
+  font-family: 'Times New Roman', Times, serif;
+}
+.logo{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.name{
+  font-size: 27px;
+  font-weight: 600;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: aliceblue;
+}
+body{
+  background-color: #1e1e20;
+}
+li{
+  list-style-type: none;
+  color: white;
+}
+ul{
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+}
+.log{
+  display: flex;
+  gap: 3px;
+  align-items: center;
+}
+.button{
+  background-color: chartreuse;
+  font-size: 17px;
+  height: 30px;
+  border-radius: 10px;
+}

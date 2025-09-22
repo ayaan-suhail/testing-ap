@@ -1,0 +1,9 @@
+.container{
+    color: antiquewhite;
+}
+.box{
+    display: flex;
+    justify-content: center;
+    height: 500px;
+    align-items: center;
+}
